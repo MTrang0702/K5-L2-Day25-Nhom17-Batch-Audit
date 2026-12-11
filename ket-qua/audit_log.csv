@@ -8,3 +8,6 @@ lo2,s01f44,p24,Car,2,P2,Y,E7,nang,box,N,points_near lech ~+1.9m x n=25; cho came
 lo3,s03f14,p25,Cyclist,2,P2,Y,,,box,N,yaw_gap 177.3 do vs Car gan nhat; can camera xac nhan E1
 lo3,s03f45,p3,Cyclist,2,P2,Y,,,box,N,yaw_gap 175.7 do vs Car gan nhat; can camera xac nhan E1
 lo3,s05f24,p26,Cyclist,2,P2,Y,,,box,N,yaw_gap 170.5 do vs Car gan nhat; can camera xac nhan E1
+lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=277 (d=8.3m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"
+lo3,s05f24,p9,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=483 (d=13.4m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"
+lo3,s04f59,p14,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=817 (d=14.4m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"

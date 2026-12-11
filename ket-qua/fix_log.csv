@@ -2,3 +2,4 @@ lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
 lo1,box,Car,dz,-1.53955,E2 day box -0.159 so peer Car -1.699,1,-0.159,-1.699,Y
 lo1,box,Car,dz,-1.8076,E2 day box +0.109 so peer Car -1.699,1,+0.109,-1.699,Y
 lo1,box,Car,dz,-1.6697,E2 day box -0.029 so peer Car -1.699,1,-0.029,-1.699,Y
+lo3,lo,Cyclist,dyaw,3.1416,"L-YAW: 3/3 Cyclist gan tam tren camera nguoc dau-duoi 180 do (s03f45:p2, s05f24:p9, s04f59:p14)",38,"reversed_rate_cyclist=0.41 (7/17 vs peer 0.23)","reversed_rate_cyclist=0.18 (3/17 vs peer 0.23)",cho_P4_V3
