@@ -40,34 +40,6 @@
   {
     "lot": "lo2",
     "flag": true,
-    "type": "L-SIZE",
-    "evidence": {
-      "n_car": 61,
-      "inside_table_car": 0.51,
-      "peer_inside_table_car": 0.57,
-      "median_l_car": 4.39,
-      "peer_median_l_car": 4.04,
-      "median_w_car": 1.83,
-      "peer_median_w_car": 1.74,
-      "median_h_car": 1.56,
-      "peer_median_h_car": 1.5,
-      "n_cyclist": 30,
-      "inside_table_cyclist": 0.53,
-      "peer_inside_table_cyclist": 0.97,
-      "median_l_cyclist": 1.95,
-      "peer_median_l_cyclist": 1.89,
-      "median_w_cyclist": 0.78,
-      "peer_median_w_cyclist": 0.7,
-      "suggest_scale_w_cyclist": 0.888,
-      "median_h_cyclist": 1.48,
-      "peer_median_h_cyclist": 1.75,
-      "suggest_scale_h_cyclist": 1.188
-    },
-    "rule": "batch_rule_size"
-  },
-  {
-    "lot": "lo2",
-    "flag": true,
     "type": "L-XY",
     "evidence": {
       "n_xy_car": 59,
@@ -79,7 +51,7 @@
       "suggest_dy_car": -0.07,
       "n_xy_cyclist": 30,
       "median_shift_x_cyclist": -0.081,
-      "median_shift_y_cyclist": 0.008,
+      "median_shift_y_cyclist": 0.002,
       "peer_shift_x_cyclist": 0.051,
       "peer_shift_y_cyclist": 0.05
     },

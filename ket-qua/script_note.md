@@ -44,6 +44,6 @@ Kết quả trên 6 lô thật (lần chạy đầu):
 
 ## 4. Sau T4 (P2 điền)
 
-- Cảnh báo được xác nhận: lo1 có 3 box Car E2 riêng lẻ (đáy ~0 so với median peer Car -1.699) đã sửa bằng `--only --dz` trong `lo1_fixed.json`; đây là lỗi box lẻ, không phải lỗi cả lô nên không dịch cả lô.
-- Cảnh báo bị bác bỏ / chưa đủ bằng chứng cả lô: lo1 `L-Z` từ `batch_rule_base` vẫn nghi nhầm ở Cyclist (đáy tuyệt đối lệch nhưng `base-ground` chỉ ~+0,2 và chênh lô khác ~0,10); lo1/lo2 `L-XY` mới chỉ có vài box lệch lớn, chưa thấy cùng hướng đủ để kết luận cả lô.
-- Lỗi script bỏ sót / chờ camera: lo2 có 3 Car E7 (tâm lệch ~+2 m theo `points_near`) và lo3 có Cyclist `yaw_gap` 170–177° so với Car gần nhất; cần ảnh camera xác nhận trước khi gắn E1/E7 hoặc sửa.
+- Cảnh báo được xác nhận: lo1 có 3 box Car E2 riêng lẻ (đáy ~0 so với median peer Car -1,699) đã sửa bằng `--only --dz`; lo2 `L-SIZE` ở Cyclist được xác nhận (median w 0,78/h 1,48 so với peer 0,70/1,75; trong Bảng 4.3 0,53 so với 0,97) và đã sửa cả lớp bằng `scale-w 0,888` / `scale-h 1,188 --keep-base`; lo3 `L-YAW` Cyclist được P3 xác nhận bằng camera (tỉ lệ 0,41 tuy chưa đạt 2× peer 0,23) và đã sửa `dyaw=pi`, P4 xác minh OK; lo4 `L-SIZE` Car do P4 sửa scale 3 cạnh.
+- Cảnh báo bị bác bỏ / chưa đủ bằng chứng cả lô: lo1 `L-Z` từ `batch_rule_base` vẫn nghi nhầm ở Cyclist (đáy tuyệt đối lệch nhưng `base-ground` chỉ ~+0,2 và chênh lô khác ~0,10); lo1/lo2 `L-XY` mới chỉ có vài box lệch lớn, chưa thấy cùng hướng đủ để kết luận cả lô; 3 Car lo2 nghi E7 bị bác bỏ sau khi xem `points_in` (lệch ~+1,6 m cùng hướng mặt nhìn LiDAR/một phía xe, không kết luận lỗi tâm).
+- Lỗi script bỏ sót: script bỏ sót lo3 `L-YAW` trên Cyclist vì tỉ lệ 0,41 chưa đạt 2× peer 0,23; chỉ khi mở camera mới bắt được. lo6 `L-Z` vẫn là cờ mạnh nhất còn lại (`suggest_dz=-0,44`) chờ sửa/xác minh.

@@ -2,15 +2,18 @@ lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
 lo1,s03f21,p9,Car,2,P2,Y,E2,nang,box,Y,base -0.159 vs peer Car -1.699; da --only --dz -1.53955
 lo1,s04f15,p4,Car,2,P2,Y,E2,nang,box,Y,base +0.109 vs peer Car -1.699; da --only --dz -1.8076
 lo1,s05f39,p21,Car,2,P2,Y,E2,nang,box,Y,base -0.029 vs peer Car -1.699; da --only --dz -1.6697
-lo2,s02f22,p15,Car,2,P2,Y,E7,nang,box,N,points_near lech ~+2.0m x n=125; cho camera; chua sua
-lo2,s03f33,p7,Car,2,P2,Y,E7,nang,box,N,points_near lech ~+1.9m x n=25; cho camera; chua sua
-lo2,s01f44,p24,Car,2,P2,Y,E7,nang,box,N,points_near lech ~+1.9m x n=25; cho camera; chua sua
+lo2,s02f22,p15,Car,2,P2,Y,OK,,box,N,points_in lech +1.6m nhung cung huong mat nhin LiDAR; khong ket luan E7
+lo2,s03f33,p7,Car,2,P2,Y,OK,,box,N,points_in lech +1.6m nhung cung huong mat nhin LiDAR; khong ket luan E7
+lo2,s01f44,p24,Car,2,P2,Y,OK,,box,N,points_in lech +1.6m nhung cung huong mat nhin LiDAR; khong ket luan E7
+lo2,s01f44,p6,Cyclist,2,P2,Y,E3,chinh,class,Y,h=0.92 l=1.46 ngoai Bang 4.3; da sua lop Cyclist scale-w/h
+lo2,s03f33,p11,Cyclist,2,P2,Y,E3,chinh,class,Y,h=1.15 ngoai Bang 4.3; da sua lop Cyclist scale-w/h
+lo2,s01f05,p3,Cyclist,2,P2,Y,E3,chinh,class,Y,h=1.15 ngoai Bang 4.3; da sua lop Cyclist scale-w/h
 lo3,s03f14,p25,Cyclist,2,P2,Y,,,box,N,yaw_gap 177.3 do vs Car gan nhat; can camera xac nhan E1
 lo3,s03f45,p3,Cyclist,2,P2,Y,,,box,N,yaw_gap 175.7 do vs Car gan nhat; can camera xac nhan E1
 lo3,s05f24,p26,Cyclist,2,P2,Y,,,box,N,yaw_gap 170.5 do vs Car gan nhat; can camera xac nhan E1
-lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=277 (d=8.3m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"
-lo3,s05f24,p9,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=483 (d=13.4m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"
-lo3,s04f59,p14,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=817 (d=14.4m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"
+lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,lo,Y,pp_id=277 (d=8.3m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)
+lo3,s05f24,p9,Cyclist,2,P3,Y,E1,nang,lo,Y,pp_id=483 (d=13.4m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)
+lo3,s04f59,p14,Cyclist,2,P3,Y,E1,nang,lo,Y,pp_id=817 (d=14.4m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)
 lo3,s01f33,p23,Cyclist,3,P4,Y,OK,,lot,Y,Xác minh sau sửa lo3_fixed (Cyclist dyaw=pi): cam07 (18.2 m) mặt trước box khớp đầu xe máy
 lo3,s03f14,p25,Cyclist,3,P4,Y,OK,,lot,Y,Xác minh sau sửa lo3_fixed: cam01 (24.5 m) mặt trước box khớp đầu xe máy
 lo3,s05f12,p4,Cyclist,3,P4,Y,OK,,lot,Y,Xác minh sau sửa lo3_fixed: cam06 (29.7 m) mặt trước box khớp hướng chạy sang trái
