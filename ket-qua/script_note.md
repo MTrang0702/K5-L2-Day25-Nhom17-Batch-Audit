@@ -44,6 +44,6 @@ Kết quả trên 6 lô thật (lần chạy đầu):
 
 ## 4. Sau T4 (P2 điền)
 
-- Cảnh báo được xác nhận:
-- Cảnh báo bị bác bỏ:
-- Lỗi script bỏ sót:
+- Cảnh báo được xác nhận: lo1 có 3 box Car E2 riêng lẻ (đáy ~0 so với median peer Car -1.699) đã sửa bằng `--only --dz` trong `lo1_fixed.json`; đây là lỗi box lẻ, không phải lỗi cả lô nên không dịch cả lô.
+- Cảnh báo bị bác bỏ / chưa đủ bằng chứng cả lô: lo1 `L-Z` từ `batch_rule_base` vẫn nghi nhầm ở Cyclist (đáy tuyệt đối lệch nhưng `base-ground` chỉ ~+0,2 và chênh lô khác ~0,10); lo1/lo2 `L-XY` mới chỉ có vài box lệch lớn, chưa thấy cùng hướng đủ để kết luận cả lô.
+- Lỗi script bỏ sót / chờ camera: lo2 có 3 Car E7 (tâm lệch ~+2 m theo `points_near`) và lo3 có Cyclist `yaw_gap` 170–177° so với Car gần nhất; cần ảnh camera xác nhận trước khi gắn E1/E7 hoặc sửa.

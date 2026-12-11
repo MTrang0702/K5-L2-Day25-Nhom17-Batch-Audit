@@ -1,0 +1,4 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,box,Car,dz,-1.53955,E2 day box -0.159 so peer Car -1.699,1,-0.159,-1.699,Y
+lo1,box,Car,dz,-1.8076,E2 day box +0.109 so peer Car -1.699,1,+0.109,-1.699,Y
+lo1,box,Car,dz,-1.6697,E2 day box -0.029 so peer Car -1.699,1,-0.029,-1.699,Y

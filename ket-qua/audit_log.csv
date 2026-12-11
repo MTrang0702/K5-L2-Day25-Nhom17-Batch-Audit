@@ -1,0 +1,10 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s03f21,p9,Car,2,P2,Y,E2,nang,box,Y,base -0.159 vs peer Car -1.699; da --only --dz -1.53955
+lo1,s04f15,p4,Car,2,P2,Y,E2,nang,box,Y,base +0.109 vs peer Car -1.699; da --only --dz -1.8076
+lo1,s05f39,p21,Car,2,P2,Y,E2,nang,box,Y,base -0.029 vs peer Car -1.699; da --only --dz -1.6697
+lo2,s02f22,p15,Car,2,P2,Y,E7,nang,box,N,points_near lech ~+2.0m x n=125; cho camera; chua sua
+lo2,s03f33,p7,Car,2,P2,Y,E7,nang,box,N,points_near lech ~+1.9m x n=25; cho camera; chua sua
+lo2,s01f44,p24,Car,2,P2,Y,E7,nang,box,N,points_near lech ~+1.9m x n=25; cho camera; chua sua
+lo3,s03f14,p25,Cyclist,2,P2,Y,,,box,N,yaw_gap 177.3 do vs Car gan nhat; can camera xac nhan E1
+lo3,s03f45,p3,Cyclist,2,P2,Y,,,box,N,yaw_gap 175.7 do vs Car gan nhat; can camera xac nhan E1
+lo3,s05f24,p26,Cyclist,2,P2,Y,,,box,N,yaw_gap 170.5 do vs Car gan nhat; can camera xac nhan E1
