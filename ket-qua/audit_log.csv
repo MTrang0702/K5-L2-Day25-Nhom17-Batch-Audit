@@ -17,3 +17,5 @@ lo3,s05f12,p4,Cyclist,3,P4,Y,OK,,lot,Y,Xác minh sau sửa lo3_fixed: cam06 (29.
 lo4,s04f07,p6,Car,2,P4,Y,E3,chinh,lot,Y,Cam08 (5.0 m) và view bên: Car 4.06x1.58x1.29 cắt ngang nóc và hẹp hơn bánh; xác nhận L-SIZE co 3 cạnh
 lo4,s05f09,p5,Car,2,P4,Y,E3,chinh,lot,Y,Cam08 (7.1 m) và view bên: xe MPV trắng 4.00x1.52x1.24 thấp và hẹp rõ so với đám điểm; xác nhận L-SIZE
 lo4,s03f52,p31,Car,2,P4,Y,E3,chinh,lot,Y,Cam09 (5.9 m) và view bên: xe Audi trắng 3.73x1.63x1.23 ngắn/hẹp/thấp cùng chiều; đáy vẫn sát đất
+lo1,s01f29,p2,Car,3,P3,Y,E7,nang,lo,N,"pp_id=122 (x=11.9, y=3.5); V3 xac minh lo1_fixed thay box van bi lech ngang so voi point cloud (L-XY chua duoc sua ca lo)"
+lo1,s03f49,p1,Car,3,P3,Y,E7,nang,lo,N,"pp_id=49 (x=9.8, y=-0.7); V3 xac minh lo1_fixed thay box van bi lech ngang so voi point cloud (L-XY chua duoc sua ca lo)"
