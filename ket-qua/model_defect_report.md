@@ -2,7 +2,7 @@
 
 ## 1. Tóm tắt
 
-Trong 6 lô pre-label 3D (`lo1`–`lo6`, tổng 1.060 box trong bán kính 50 m), script đo cả lô (`batch_checks.py`) phát hiện lỗi hệ thống rõ nhất ở `lo6` (`L-Z`, toàn bộ 3 lớp bay cao +0,52 m đến +0,87 m so với mặt đất), `lo4` (`L-SIZE`, toàn bộ 135 `Car` bị thu nhỏ ~15%, 0% nằm trong Bảng 4.3), `lo1` (`L-XY`, cả `Car` và `Cyclist` lệch tâm cùng hướng), và `lo2` (tín hiệu `L-SIZE` ở `Cyclist` và `L-XY` ở `Car` cần xác minh thêm do khác cảnh có `Truck`/`Bus`). Ở `lo3`, dù script không gắn cờ do ngưỡng `2×`, việc soi trực tiếp ảnh camera ở Vòng 2 (P3) đã xác nhận **`3/3` `Cyclist` bị quay ngược đầu–đuôi 180° (`L-YAW`)** và đã sửa toàn bộ `38` box trong `lo3_fixed.json` (`--dyaw 3.1416`, kéo `reversed_rate_cyclist` từ `0,41` xuống `0,18`). Lô `lo5` không bị gắn cờ hệ thống (`L-NONE`), riêng `Pedestrian` (`n = 10`) bay cao `+0,494 m`. *(Cập nhật thêm kết quả sửa các lô còn lại sau khi chốt T4).*
+Trong 6 lô pre-label 3D (`lo1`–`lo6`, tổng 1.060 box trong bán kính 50 m), nhóm đã xác nhận 4 lỗi hệ thống cả lô và 2 lô sạch: `lo3` (`L-YAW` trên 38 `Cyclist`, script bỏ sót do ngưỡng `2×`, P3 phát hiện trên camera và đã sửa `lo3_fixed.json` với `--dyaw 3.1416`, kéo `reversed_rate_cyclist` từ `0,41` xuống `0,18` → **Release**), `lo4` (`L-SIZE` trên 135 `Car`, đã sửa `lo4_fixed.json` với `--scale-l 1.141 --scale-w 1.168 --scale-h 1.174 --keep-base`, kéo tỉ lệ Bảng 4.3 từ `0,00` lên `0,55` → **Release**), `lo1` (`L-XY` trên `Car`/`Cyclist`, `lo1_fixed.json` mới sửa 3 box lẻ `E2` nên P3 Vòng 3 và QC 5/9 `E7` xác nhận vẫn còn lệch ngang → **Rework**), `lo6` (`L-Z` toàn bộ 3 lớp bay cao `+0,52 m` đến `+0,87 m`, chưa có `lo6_fixed.json`, QC 6/10 `E2` → **Rework**). Hai lô `lo2` (QC 9/10 `OK`, 0 `E7`, 0 `L-SIZE`) và `lo5` (QC không mã lặp > 30%) đều là `L-NONE` → **Release**.
 
 ## 2. Lỗi theo class × khoảng cách × batch
 
@@ -37,16 +37,14 @@ Số liệu dạng `số box bị gắn cờ / tổng số box trong bán kính 
 
 ## 3. Nguyên nhân gốc
 
-*(Cần đối chiếu và chốt lại cùng P1 sau khi hoàn tất Vòng 2–3 T4)*
-
 | Batch | Nguyên nhân (nhãn / model / cảm biến / quy trình) | Bằng chứng |
 |---|---|---|
-| lo1 | quy trình / cảm biến *(chờ xác nhận T4)* | `batch_rule_xy`: cả `Car` (n=131, `dx=-0.19, dy=+0.35`) và `Cyclist` (n=69, `dx=-0.13, dy=+0.33`) lệch tâm cùng hướng trên mặt bằng XY. |
-| lo2 | model *(chờ xác nhận T4)* | Cảnh khác (có `Truck`/`Bus`, ít `Car`); `Cyclist` thấp/rộng hơn (`h=1.48` vs `1.75`, `w=0.78` vs `0.70`, `inside_table=0.53` vs `0.97`); `Car` dịch tâm `x` về phía cảm biến do chỉ thấy mặt gần LiDAR. |
-| lo3 | quy trình / model | **`L-YAW` trên `Cyclist` (`38` box):** script bỏ sót do `0,41` chưa đạt `2×` peer (`0,23`), nhưng P3 mở ảnh camera xác nhận `3/3` box gần tâm (`s03f45:p2`, `s05f24:p9`, `s04f59:p14`) ngược 180°; sau sửa `dyaw = 3.1416` (`lo3_fixed.json`), `reversed_rate_cyclist` giảm từ `0,41` xuống `0,18`. |
-| lo4 | quy trình / model *(chờ xác nhận T4)* | `batch_rule_size`: toàn bộ 135 `Car` bị thu nhỏ đồng loạt cả 3 chiều (`3.54 × 1.49 × 1.27 m` vs peer `4.04 × 1.74 × 1.50 m`), 0% trong Bảng 4.3 (`suggest_scale ≈ 1.14 / 1.17 / 1.17`). |
-| lo5 | model *(lỗi lẻ, không lỗi cả lô)* | `L-NONE` trên `Car` và `Cyclist`; riêng `Pedestrian` (n=10 < ngưỡng 15) có `med(base-ground)=+0.494 m` và 7/10 box bị cờ. |
-| lo6 | cảm biến / quy trình *(chờ xác nhận T4)* | `batch_rule_ground`: toàn bộ 3 lớp bay cao cùng chiều (`Car +0.518 m`, `Cyclist +0.555 m`, `Pedestrian +0.873 m`; gợi ý `dz = -0.44 m`), tỉ lệ cờ `Car < 15 m` lên tới 91%. |
+| lo1 | cảm biến | `batch_rule_xy`: cả `Car` (n=130, `dx=-0,18, dy=+0,33`) và `Cyclist` (n=69, `dx=-0,13, dy=+0,33`) lệch tâm cùng hướng trên mặt bằng XY; P3 Vòng 3 (`s01f29:p2`, `s03f49:p1`) và QC 5/9 `E7` (`55,6%`) xác nhận lỗi chưa được sửa → **Rework**. |
+| lo2 | model *(lỗi lẻ, không lỗi cả lô — `L-NONE`)* | Khác cảnh/nguồn (có `Truck`/`Bus`, không `pp_score`); mẫu QC 10 box đạt **9/10 `OK`** (0 `E7`, 0 `L-SIZE`, chỉ 1 `E3 nhe` ở 47 m) → bác bỏ cờ nhầm, **Release**. |
+| lo3 | quy trình | **`L-YAW` trên `Cyclist` (`38` box):** script bỏ sót do `0,41` chưa đạt `2×` peer (`0,23`), P3 mở camera xác nhận `3/3` box gần tâm (`s03f45:p2`, `s05f24:p9`, `s04f59:p14`) ngược 180°; sau sửa `dyaw = 3.1416` (`lo3_fixed.json`), `reversed_rate_cyclist` giảm `0,41 → 0,18`, P4 Vòng 3 khớp `3/3` và QC 12 box 0 lỗi `E1` → **Release**. |
+| lo4 | quy trình | **`L-SIZE` trên `Car` (`135` box):** toàn bộ 135 `Car` bị co 3 chiều (`3,54 × 1,49 × 1,27 m` vs peer `4,04 × 1,74 × 1,50 m`, 0% trong Bảng 4.3); P4 xác nhận 3/3 box nhiều điểm (`s04f07:p6`, `s05f09:p5`, `s03f52:p31`) và sửa `--scale-l 1.141 --scale-w 1.168 --scale-h 1.174 --keep-base` (`lo4_fixed.json`) về `4,04 × 1,74 × 1,50 m` (trong bảng `0,55`), QC 9 box 0 lỗi `E3` → **Release**. |
+| lo5 | model *(lỗi lẻ, không lỗi cả lô — `L-NONE`)* | Không chỉ số nào vượt ngưỡng (`Car +0,143 m`, `Cyclist +0,026 m`); `Pedestrian` (`n=10 < 15`) bay cao `+0,494 m` là lỗi lẻ; QC 10 box không mã lặp > 30%, 0 lỗi `nang` → **Release**. |
+| lo6 | cảm biến | **`L-Z` toàn lô:** `batch_rule_ground` cho thấy cả 3 lớp bay cao cùng chiều (`Car +0,518 m`, `Cyclist +0,555 m`, `Pedestrian +0,873 m`; 91% `Car < 15 m` bị cờ); QC bản gốc có **6/10 `E2`** (4 `nang`, 2 `chinh`), chưa có `lo6_fixed.json` → **Rework**. |
 
 ## 4. So với Day 24
 
