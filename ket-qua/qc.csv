@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p7,Cyclist,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E6,chinh,"Box ma Cyclist phía sau xe trắng/bụi cây 18 m, b-g +0.69 m"
+lo1,s01f29,p15,Car,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E7,chinh,Xe đen 25 m (cam05): box lệch ngang khỏi thân xe do L-XY chưa sửa (sx=+0.91 m)
+lo1,s01f29,p22,Cyclist,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E6,nhe,"Nghi box ma trên bụi cây 31 m, score 0.28"
+lo1,s01f29,p31,Cyclist,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E7,chinh,Cyclist 30 m sau dải phân cách: box lệch ngang sy=+0.41 m
+lo1,s01f59,p12,Cyclist,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E2,chinh,"Đáy lệch +0.82 m, khuất sau thân xe thu dữ liệu 11 m (sy=+0.38 m)"
+lo1,s03f21,p9,Car,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E6,chinh,"Box ma trên biển báo/trạm gác 36 m, 0 điểm LiDAR trong box, b-g +0.50 m"
+lo1,s03f21,p24,Car,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E7,chinh,Xe đỏ ngã tư 45 m (cam09): box lệch tâm sx=+1.31 m
+lo1,s03f49,p28,Car,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E7,chinh,"Xe 10 m (n=527, cam06): box lệch vào dải cây/lề đường (sy=-0.48 m) do L-XY"
+lo1,s05f39,p7,Car,0550b3a5988adb7a73f21be8dbab5c6449aedcb3ef012d68736540f1018b5c1d,P1,E7,chinh,Xe van xanh 32 m (cam01): box nằm lệch sang làn bên cạnh do L-XY
+lo2,s01f05,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E3,nhe,Xe MPV/van 47 m (cam01): kích thước 4.60x2.49x2.58 m hơi rộng/cao so với Car
+lo2,s01f05,p12,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Xe đạp sau rào trắng 40 m, đáy -0.25 m chấp nhận"
+lo2,s01f44,p2,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Xe máy 42 m bị che sau xe xanh, đáy -0.08 m đúng kích thước"
+lo2,s01f44,p18,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Người áo đỏ đi xe đạp 16 m (n=166) ôm khít, đúng hướng"
+lo2,s01f44,p29,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Xe Mercedes trắng 9 m (n=958) ôm khít, đúng hướng"
+lo2,s02f22,p6,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Người đi bộ gần vỉa hè 20 m (n=71) ôm khít, đáy +0.19 m"
+lo2,s02f22,p14,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Xe máy 10 m (n=326) ôm khít chiều cao 1.50 m và hướng đầu xe
+lo2,s02f22,p18,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Người đi bộ gần trạm xe buýt 28 m ôm khít
+lo2,s04f12,p7,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Xe sedan đen 37 m, đáy -0.03 m khớp kích thước"
+lo2,s05f28,p3,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Xe máy vỉa hè 21 m khuất một phần sau tủ điện, đáy +0.05 m"
+lo3,s01f33,p11,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,"Xe xanh 17 m (n=451, sc=0.93) ôm khít, đáy +0.04 m"
+lo3,s01f33,p17,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E2,chinh,Cyclist 31 m khuất cạnh xe trắng: đáy âm -0.78 m (hướng đã đúng sau sửa)
+lo3,s03f14,p14,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,"Xe 9 m (n=1223) bên lề cam08, đáy -0.20 m đạt"
+lo3,s03f45,p11,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,chinh,"Box ma trên dải phân cách cây xanh 16 m, score 0.26"
+lo3,s03f45,p36,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,chinh,"Box ma trên bụi cây dải phân cách 11 m, score 0.35"
+lo3,s04f59,p5,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E2,nhe,Xe đen 40 m đúng hướng nhưng đáy hơi cao +0.31 m
+lo3,s04f59,p6,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,nhe,"Box dư trên làn đường trống 21 m, 24 điểm"
+lo3,s05f12,p7,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,"Xe SUV trắng 48 m (sc=0.93) ôm khít, đáy -0.03 m"
+lo3,s05f12,p10,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,"Xe con sau dải phân cách 31 m (sc=0.69), đáy -0.07 m"
+lo3,s05f24,p5,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,"Xe van bạc 20 m (n=316) ôm khít, đáy +0.08 m"
+lo3,s05f24,p23,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,"Xe 17 m (n=264) gần xe máy, đáy +0.10 m"
+lo3,s05f24,p31,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,nhe,Chỉ còn 3 điểm ở 47 m khuất sau xe máy xanh
+lo4,s02f06,p12,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,OK,,"Xe con 13 m (n=658, sc=0.91) kích thước 3.83x1.89x1.37 sau sửa đạt"
+lo4,s02f27,p14,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,OK,,"Xe bạc 31 m (n=150) kích thước 4.39x1.83x1.68, đáy +0.15 m sau sửa đạt"
+lo4,s02f27,p15,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,OK,,"Xe sau Audi trắng 36 m, kích thước 3.83x1.74x1.50 sau sửa đạt"
+lo4,s02f27,p24,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,OK,,"Xe ngã tư 46 m, kích thước 4.23x1.84x1.51 sau sửa đạt"
+lo4,s04f07,p1,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,E2,nhe,"Xe SUV đen 17 m (n=775) ôm khít sau sửa L-SIZE, đáy +0.31 m sát ngưỡng"
+lo4,s04f07,p17,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,OK,,"Xe phía trước BMW xanh 24 m, kích thước sau sửa đạt, đáy -0.11 m"
+lo4,s04f07,p18,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,E6,chinh,"Box ma trên hàng rào vàng 11 m, 30 điểm"
+lo4,s04f07,p20,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,OK,,Xe BMW xanh 12 m (n=1262) ôm khít nóc và bánh sau sửa L-SIZE
+lo4,s04f27,p16,Car,719de7d2506c3cb4f544c9f38e739737e7d58fb69befe210c962c7298353c068,P3,OK,,"Xe trắng 36 m (sc=0.94) kích thước 4.42x1.79x1.52, đáy -0.01 m đạt"
+lo5,s01f40,p9,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E2,chinh,Car 11 m (n=536) sát lề: đáy âm -0.41 m và hơi lệch vào bụi cây
+lo5,s01f40,p21,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,chinh,"Box ma Cyclist trên cốp xe Mercedes trắng/bụi cây 11 m, b-g +0.80 m"
+lo5,s01f40,p22,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,"Cyclist 39 m khuất sau thân xe thu dữ liệu, đáy +0.11 m"
+lo5,s02f33,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,chinh,"Box ma Car trên mặt đường 18 m, chỉ có 1 điểm LiDAR"
+lo5,s02f33,p3,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nhe,"Box ma trên vỉa hè/cây 35 m, chỉ có 3 điểm LiDAR"
+lo5,s02f33,p7,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E2,chinh,"Cyclist trong vùng cây 22 m, đáy bay +0.72 m"
+lo5,s02f33,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nhe,Nghi box ma trên bụi cây/thân cây ven đường 24 m
+lo5,s02f33,p24,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nhe,"Box ma sau lan can/bụi cây 17 m, score 0.27"
+lo5,s04f13,p18,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,"Xe bạc 31 m (n=119) ôm khít, đáy +0.11 m"
+lo5,s05f19,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,"Xe đỏ/bạc 36 m (n=111) ôm khít, đáy +0.11 m"
+lo6,s01f43,p9,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,E2,nang,"Xe xanh 15 m (sc=0.92): đáy bay cao +0.81 m trên không, chỉ còn 2 điểm trong box"
+lo6,s01f43,p18,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,E6,chinh,"Box ma Car trên bụi cây 27 m, score 0.21"
+lo6,s01f56,p39,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,E2,nang,"Xe tối màu 16 m (n=352, cam01): đáy box bay cao +0.45 m cắt ngang bánh xe"
+lo6,s03f57,p18,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,E2,chinh,Xe tối màu làn trái 37 m (cam01): đáy bay cao +0.37 m
+lo6,s03f57,p37,Cyclist,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,OK,,Cyclist làn xe đạp sau dải phân cách 38 m
+lo6,s04f47,p7,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,OK,,"Xe sedan bạc 25 m (sc=0.16), đáy +0.23 m trong ngưỡng"
+lo6,s04f47,p9,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,E2,nang,"Xe sedan đen 34 m (sc=0.84, cam09): đáy box bay cao +0.48 m khỏi mặt đường"
+lo6,s05f41,p4,Cyclist,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,E2,chinh,Cyclist 28 m (cam08): đáy box bay cao +0.66 m trên bụi cây
+lo6,s05f41,p7,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,E2,nang,"Xe Tesla trắng 6 m (n=2381, cam07): đáy box bay cao +0.57 m cắt giữa bánh xe"
+lo6,s05f41,p24,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P5,OK,,"Box ven bụi cây 31 m, đáy -0.11 m"

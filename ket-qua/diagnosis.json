@@ -1,0 +1,78 @@
+{
+  "group": "Nhom17",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "Car, Cyclist",
+      "fix": {},
+      "evidence": "lo1_fixed.json chi sua dz 3 box le (s03f21:p9, s04f15:p4, s05f39:p21), chua sua lech ngang L-XY; batch_report_sau_sua.json van co L-XY (Car n=130 suggest dx=-0.18, dy=+0.33; Cyclist n=69 suggest dx=-0.13, dy=+0.33); QC 9 box co 5/9 E7 (55.6% > 30%) -> Rework",
+      "verdict": "Rework",
+      "root_cause": "cảm biến",
+      "opened": 3,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "batch_report_sau_sua.json co L-SIZE (Cyclist h=1.48 n=30) va L-XY (Car dx=-0.28 n=59) do khac nguon/canh (co Truck/Bus, khong pp_score); QC 10 box dat 9/10 OK (0 loi E7, 0 loi L-SIZE, chi 1 E3 nhe o 47m) -> bac bo co nham, Release",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.1416
+      },
+      "evidence": "P3 vong 2 mo 3/3 Cyclist (s03f45:p2, s05f24:p9, s04f59:p14) nguoc 180 do; sau xoay pi 38 Cyclist (lo3_fixed.json), reversed_rate giam 0.41 -> 0.18 (<= peer 0.23) va batch_report_sau_sua ve L-NONE; P4 vong 3 (s01f33:p23, s03f14:p25, s05f12:p4) 3/3 khop dau xe; QC 12 box 0 loi E1",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 9,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.141,
+        "scale_w": 1.168,
+        "scale_h": 1.174,
+        "keep_base": true
+      },
+      "evidence": "Car 3.54x1.49x1.27 so voi 4.04x1.74x1.50 (n=135), 0/135 trong Bang 4.3, day sat dat (+0.091); P4 soi 3 Car (s04f07:p6, s05f09:p5, s03f52:p31) xac nhan co 3 canh; sau scale giu day 135 Car ve 4.04x1.74x1.50, trong bang 0.55, het co L-SIZE, QC 9 box 0 loi E3",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 3,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "batch_report_sau_sua.json la L-NONE (base-ground Car +0.143 n=114, Cyclist +0.026 n=49, Car trong bang 0.69, Cyclist nguoc 0.13); Pedestrian +0.494 (n=10) la loi le; QC 10 box khong ma lap > 30% (E2 2/10, E6 2/10), 0 loi nang",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car, Cyclist, Pedestrian",
+      "fix": {},
+      "evidence": "Chua co lo6_fixed.json trong ket-qua/; batch_report_sau_sua.json van co L-Z (base-ground Car +0.518 n=117 vs +0.079, Cyclist +0.555 n=56 vs +0.116, 70% E2); QC 10 box co 6/10 E2 (4 nang, 2 chinh = 60% > 30%) -> Rework",
+      "verdict": "Rework",
+      "root_cause": "cảm biến",
+      "opened": 0,
+      "final_file": ""
+    }
+  }
+}
