@@ -9,7 +9,7 @@
       "evidence": "lo1_fixed.json chi sua dz 3 box le (s03f21:p9, s04f15:p4, s05f39:p21), chua sua lech ngang L-XY; batch_report_sau_sua.json van co L-XY (Car n=130 suggest dx=-0.18, dy=+0.33; Cyclist n=69 suggest dx=-0.13, dy=+0.33); QC 9 box co 5/9 E7 (55.6% > 30%) -> Rework",
       "verdict": "Rework",
       "root_cause": "cảm biến",
-      "opened": 3,
+      "opened": 5,
       "final_file": "lo1_fixed.json"
     },
     "lo2": {
