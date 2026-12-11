@@ -11,3 +11,9 @@ lo3,s05f24,p26,Cyclist,2,P2,Y,,,box,N,yaw_gap 170.5 do vs Car gan nhat; can came
 lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=277 (d=8.3m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"
 lo3,s05f24,p9,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=483 (d=13.4m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"
 lo3,s04f59,p14,Cyclist,2,P3,Y,E1,nang,lo,Y,"pp_id=817 (d=14.4m); camera xac nhan box Cyclist quay nguoc 180 do (L-YAW)"
+lo3,s01f33,p23,Cyclist,3,P4,Y,OK,,lot,Y,Xác minh sau sửa lo3_fixed (Cyclist dyaw=pi): cam07 (18.2 m) mặt trước box khớp đầu xe máy
+lo3,s03f14,p25,Cyclist,3,P4,Y,OK,,lot,Y,Xác minh sau sửa lo3_fixed: cam01 (24.5 m) mặt trước box khớp đầu xe máy
+lo3,s05f12,p4,Cyclist,3,P4,Y,OK,,lot,Y,Xác minh sau sửa lo3_fixed: cam06 (29.7 m) mặt trước box khớp hướng chạy sang trái
+lo4,s04f07,p6,Car,2,P4,Y,E3,chinh,lot,Y,Cam08 (5.0 m) và view bên: Car 4.06x1.58x1.29 cắt ngang nóc và hẹp hơn bánh; xác nhận L-SIZE co 3 cạnh
+lo4,s05f09,p5,Car,2,P4,Y,E3,chinh,lot,Y,Cam08 (7.1 m) và view bên: xe MPV trắng 4.00x1.52x1.24 thấp và hẹp rõ so với đám điểm; xác nhận L-SIZE
+lo4,s03f52,p31,Car,2,P4,Y,E3,chinh,lot,Y,Cam09 (5.9 m) và view bên: xe Audi trắng 3.73x1.63x1.23 ngắn/hẹp/thấp cùng chiều; đáy vẫn sát đất
