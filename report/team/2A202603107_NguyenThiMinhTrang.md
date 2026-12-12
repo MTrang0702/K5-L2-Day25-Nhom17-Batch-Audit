@@ -1,4 +1,4 @@
-# Báo cáo cá nhân · 2A202603107 Nguyen Thi Minh Trang (P2)
+# Báo cáo cá nhân · 2A202603107 Nguyễn Thị Minh Trang (P2)
 
 Phần việc: script thống kê cả lô + công cụ sửa (`batch_checks.py`, `fix_lot.py`), nhật ký mở/sửa, số liệu cho báo cáo lỗi model và phiếu lỗi.
 
